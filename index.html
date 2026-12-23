@@ -4,15 +4,91 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Joshua Burnard | Systems Analyst, Data Scientist &amp; Web Developer</title>
-  <meta name="description" content="Joshua Burnard is a San Diego systems analyst, data scientist and web developer. As Presearch’s first data scientist, he built its analytics infrastructure and reporting tools, developed Maps and improved Calculator.">
+  <meta name="description" content="Joshua Burnard is a San Diego systems analyst, data scientist and web developer. He built Presearch Maps and a reporting app with 26 dashboard groups.">
+  <meta name="author" content="Joshua Burnard">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://joshuaburnard.com/">
   <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="Joshua Burnard | San Diego, CA">
+
   <meta property="og:type" content="website">
-  <meta property="og:description" content="How I built Presearch’s analytics infrastructure and reporting application as its first data scientist, developed Maps and improved Calculator.">
+  <meta property="og:site_name" content="Joshua Burnard">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://joshuaburnard.com/">
+  <meta property="og:title" content="Joshua Burnard | Systems Analyst, Data Scientist &amp; Web Developer">
+  <meta property="og:description" content="As Presearch’s first data scientist, I built the company’s analytics infrastructure and a reporting app with 26 dashboard groups. I also developed Presearch Maps.">
+  <meta property="og:image" content="https://joshuaburnard.com/assets/joshua-burnard.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="315">
+  <meta property="og:image:height" content="315">
+  <meta property="og:image:alt" content="Joshua Burnard smiling at Shone Farm in a blue shirt and dark jacket">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Joshua Burnard | Systems Analyst, Data Scientist &amp; Web Developer">
+  <meta name="twitter:description" content="As Presearch’s first data scientist, I built the company’s analytics infrastructure and a reporting app with 26 dashboard groups. I also developed Presearch Maps.">
+  <meta name="twitter:image" content="https://joshuaburnard.com/assets/joshua-burnard.jpg">
+  <meta name="twitter:image:alt" content="Joshua Burnard smiling at Shone Farm in a blue shirt and dark jacket">
+
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script defer src="site.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://joshuaburnard.com/#website",
+        "url": "https://joshuaburnard.com/",
+        "name": "Joshua Burnard",
+        "inLanguage": "en-US",
+        "author": {
+          "@id": "https://joshuaburnard.com/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://joshuaburnard.com/#profile",
+        "url": "https://joshuaburnard.com/",
+        "name": "Joshua Burnard | Systems Analyst, Data Scientist & Web Developer",
+        "description": "Joshua Burnard is a San Diego systems analyst, data scientist and web developer. He built Presearch Maps and a reporting app with 26 dashboard groups.",
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://joshuaburnard.com/#website"
+        },
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://joshuaburnard.com/#person",
+          "name": "Joshua Burnard",
+          "url": "https://joshuaburnard.com/",
+          "image": "https://joshuaburnard.com/assets/joshua-burnard.jpg",
+          "jobTitle": [
+            "Systems Analyst",
+            "Data Scientist",
+            "Web Developer"
+          ],
+          "homeLocation": {
+            "@type": "City",
+            "name": "San Diego, California"
+          },
+          "knowsAbout": [
+            "Systems analysis",
+            "Data science",
+            "Web development",
+            "Python",
+            "SQL",
+            "JavaScript",
+            "Machine learning"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thedatapioneer",
+            "https://github.com/TheDataPioneer"
+          ]
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -48,8 +124,8 @@
             <a class="button primary" href="#work">View my work</a>
             <a class="button secondary" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
             <span class="social">
-              <a href="https://www.linkedin.com/in/thedatapioneer" aria-label="LinkedIn profile" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
-              <a href="https://github.com/TheDataPioneer" aria-label="GitHub profile" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+              <a href="https://www.linkedin.com/in/thedatapioneer" rel="me" aria-label="LinkedIn profile" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+              <a href="https://github.com/TheDataPioneer" rel="me" aria-label="GitHub profile" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
             </span>
           </div>
         </div>
@@ -81,7 +157,7 @@
           <div class="project-text">
             <p class="category">Web development</p>
             <h3><button type="button" aria-haspopup="dialog" data-detail="maps">Presearch Maps &amp; Calculator</button></h3>
-            <p>I developed Maps with walking and driving directions. I also added percentage calculations and regional number formats to Calculator.</p>
+            <p>I built Maps in JavaScript with Apple’s MapKit JS to show walking and driving directions. I added percentage calculations and regional number formats to Calculator.</p>
             <span class="detail-link" aria-hidden="true">View project <svg class="icon"><use href="#plus"/></svg></span>
           </div>
         </article>
@@ -90,7 +166,7 @@
           <div class="project-text">
             <p class="category">Data science</p>
             <h3><button type="button" aria-haspopup="dialog" data-detail="wine">Predicting wine quality</button></h3>
-            <p>How well can a wine’s chemistry predict the score a tasting panel will give it? I compared four models to find out.</p>
+            <p>How well can a wine’s chemistry predict its tasting score? I compared four machine learning models in Python. The nearest-neighbors model had the lowest error.</p>
             <span class="detail-link" aria-hidden="true">View project <svg class="icon"><use href="#plus"/></svg></span>
           </div>
         </article>
@@ -142,8 +218,8 @@
             <span id="copy-message" role="status"></span>
           </div>
           <div class="contact-links">
-            <a href="https://www.linkedin.com/in/thedatapioneer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
-            <a href="https://github.com/TheDataPioneer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/thedatapioneer" rel="me"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+            <a href="https://github.com/TheDataPioneer" rel="me"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
           </div>
         </div>
       </div>
